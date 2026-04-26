@@ -11,3 +11,4 @@ wheels/
 
 # Boot.dev Logger-logs
 game_state.jsonl
+game_events.jsonl
